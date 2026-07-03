@@ -16,7 +16,7 @@ from tqdm import tqdm
 try:
     from pyzbar.pyzbar import decode
     PYZBAR_IMPORT_ERROR = None
-except ImportError as exc:
+except Exception as exc:
     decode = None
     PYZBAR_IMPORT_ERROR = exc
 

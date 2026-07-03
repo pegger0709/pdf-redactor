@@ -129,7 +129,13 @@ celerybeat.pid
 
 # Environments
 .env
-.venv
+.claude*
+.venv*
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
 env/
 venv/
 ENV/
